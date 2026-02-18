@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BookNest - Books</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BookNest</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Books Collection</h2>
+    <div class="book">
+      <h3>Atomic Habits</h3>
+      <p>$15.99</p>
+      <button onclick="addToCart('Atomic Habits', 15.99)">Add to Cart</button>
+    </div>
+    <div class="book">
+      <h3>The Alchemist</h3>
+      <p>$12.50</p>
+      <button onclick="addToCart('The Alchemist', 12.50)">Add to Cart</button>
+    </div>
+    <div class="book">
+      <h3>Deep Work</h3>
+      <p>$18.25</p>
+      <button onclick="addToCart('Deep Work', 18.25)">Add to Cart</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BookNest. All rights reserved.</p>
+  </footer>
+</body>
+</html>

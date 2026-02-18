@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BookNest - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Extra home-page-specific styles */
+    .hero {
+      background-image: url('images/book-hero.jpg'); /* Use your own image path */
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      background-color: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .featured-section {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .featured-section h2 {
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #333;
+    }
+
+    .featured-books {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .featured-books .book {
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BookNest</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Discover Your Next Favorite Book</h1>
+  </section>
+
+  <main>
+    <!-- Featured Books -->
+    <section class="featured-section">
+      <h2>Featured Books</h2>
+      <div class="featured-books">
+        <div class="book">
+          <h3>Atomic Habits</h3>
+          <p>$15.99</p>
+          <button onclick="addToCart('Atomic Habits', 15.99)">Add to Cart</button>
+        </div>
+        <div class="book">
+          <h3>The Alchemist</h3>
+          <p>$12.50</p>
+          <button onclick="addToCart('The Alchemist', 12.50)">Add to Cart</button>
+        </div>
+        <div class="book">
+          <h3>Deep Work</h3>
+          <p>$18.25</p>
+          <button onclick="addToCart('Deep Work', 18.25)">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BookNest. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
